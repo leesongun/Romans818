@@ -1,0 +1,16 @@
+[package]
+name = "shark-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "shark"
+path = "src/main.rs"
+
+[dependencies]
+shark-engine = { path = "../engine" }
+shark-store = { path = "../store" }
+
+[lints]
+workspace = true

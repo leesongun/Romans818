@@ -1,0 +1,11 @@
+.DS_Store
+/target/
+/.build/
+__pycache__/
+
+# Reference distribution, machine-local measurements and credentials
+/SharkSrc/
+/docs/measurements/
+*.log
+.env
+.env.*

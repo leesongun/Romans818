@@ -1,0 +1,9 @@
+[package]
+name = "shark-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "A modern Dots and Boxes engine inspired by The Shark"
+
+[lints]
+workspace = true

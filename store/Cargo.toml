@@ -1,0 +1,13 @@
+[package]
+name = "shark-store"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Transactional external-memory graph solving for Romans818"
+
+[dependencies]
+shark-engine = { path = "../engine" }
+redb = "2.6.4"
+
+[lints]
+workspace = true
